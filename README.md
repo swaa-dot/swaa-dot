@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assets/header.svg" alt="Syahwa Wahyu - Software Engineering Student" width="100%" />
+<img src="./header.svg" alt="Syahwa Wahyu - Software Engineering Student" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://linkedin.com/in/syahwa-wahyu-a81616330/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/syahwe33)
