@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="./assets/header.svg" alt="Syahwa Wahyu - Software Engineering Student" width="100%" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white)](https://linkedin.com/in/syahwa-wahyu-a81616330/)
