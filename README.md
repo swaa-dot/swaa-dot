@@ -45,7 +45,7 @@ Halo, saya **Syahwa**, mahasiswa Software Engineering di **ITSK Soepraoen Malang
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swaa-dot/swaa-dot/snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swaa-dot/snake-dark.svg" />
     <img alt="Animasi ular memakan grafik kontribusi" src="https://raw.githubusercontent.com/swaa-dot/swaa-dot/output/snake.svg" width="100%" />
   </picture>
 </div>
