@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-label="Syahwa Wahyu - Software Engineering Student">
+  <style>
+    text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+    .mono{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace;font-size:22px;fill:#7dd3fc}
+    .l{opacity:0;animation:show 12s infinite}
+    .l2{animation-delay:4s}.l3{animation-delay:8s}
+    @keyframes show{0%{opacity:0}4%,29%{opacity:1}33%,100%{opacity:0}}
+    .w{animation:drift 9s ease-in-out infinite alternate}
+    .w2{animation-duration:13s;animation-direction:alternate-reverse}
+    @keyframes drift{from{transform:translateX(-100px)}to{transform:translateX(0)}}
+    @media (prefers-reduced-motion:reduce){.l,.w{animation:none}.l1{opacity:1}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0f172a"/><stop offset="1" stop-color="#312e81"/></linearGradient>
+    <linearGradient id="wv"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <clipPath id="c"><rect width="1000" height="260" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+    <path class="w" fill="url(#wv)" opacity=".25" d="M0 215Q140 175 280 215T560 215T840 215T1120 215V260H0Z"/>
+    <path class="w w2" fill="url(#wv)" opacity=".4" d="M0 232Q110 205 220 232T440 232T660 232T880 232T1100 232V260H0Z"/>
+    <text x="500" y="105" text-anchor="middle" font-size="58" font-weight="700" fill="#f8fafc">Syahwa Wahyu</text>
+    <g text-anchor="middle">
+      <text class="mono l l1" x="500" y="155">&gt; Software Engineering Student</text>
+      <text class="mono l l2" x="500" y="155">&gt; Laravel / PostgreSQL / Next.js</text>
+      <text class="mono l l3" x="500" y="155">&gt; Code. Film. Game. Repeat.</text>
+    </g>
+  </g>
+</svg>
